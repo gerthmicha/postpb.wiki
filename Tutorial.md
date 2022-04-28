@@ -2,7 +2,7 @@
 
 This tutorial will guide you through *postpb* usage by explaining each of the panels in the app and their main functions.   
 
-## First steps 
+# First steps 
 After installing and starting *postpb* as described (here)[https://github.com/gerthmicha/postpb#installation], make sure the app runs in your browser using full screen. If you are using Rstudio, it may display the app in its viewer. In that case, you can switch to the browser by clicking 'open in browser' in the viewer's top panel. 
 
 Similar to a regular website, *postpb* is organised in multiple pages (panels) which which can be access by clicking on the tabs on the very top the the screen ('Parameters', 'Trees', 'About'). While the latter contains some general information, the former 2 are where the analyses happen. Note that the panels are completely independent of each other, meaning that can use one or both, and that you don't necessarily need to provide data from the same runs to both panels (although this is the typical use case).
