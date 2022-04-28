@@ -3,9 +3,27 @@
 This tutorial will guide you through *postpb* usage by explaining each of the panels in the app and their main functions.   
 
 # First steps 
-After installing and starting *postpb* as described (here)[https://github.com/gerthmicha/postpb#installation], make sure the app runs in your browser using full screen. If you are using Rstudio, it may display the app in its viewer. In that case, you can switch to the browser by clicking 'open in browser' in the viewer's top panel. 
+After installing and starting *postpb* as described [here](https://github.com/gerthmicha/postpb#installation), make sure the app runs in your browser using full screen. If you are using Rstudio, it may display the app in its viewer. In that case, you can switch to the browser by clicking 'open in browser' in the viewer's top panel. 
 
-Similar to a regular website, *postpb* is organised in multiple pages (panels) which which can be access by clicking on the tabs on the very top the the screen ('Parameters', 'Trees', 'About'). While the latter contains some general information, the former 2 are where the analyses happen. Note that the panels are completely independent of each other, meaning that can use one or both, and that you don't necessarily need to provide data from the same runs to both panels (although this is the typical use case).
+Similar to a regular website, *postpb* is organised in multiple pages (panels) which which can be accessed by clicking on the tabs on the very top the the screen ('Parameters', 'Trees', 'About'). While the latter contains some general information, the former 2 are where the analyses happen. Note that the panels are completely independent of each other, meaning that can use one or both, and that you don't necessarily need to provide data from the same runs to both panels (although this is the typical use case).
+
+When you start the app, you will likely have data from a Bayesian phylogenetic analysis. Typically, this would be 
+1) Parameter or trace files that contain the values of various estimated model parameters over the length of the run 
+2) Tree files containing estimated phylogenies for each iteration of the run
+
+Depending on the software used, these files may look quite differently. *postpb* works best with output files from *Phylobayes* and *MrBayes*, but should work for other Bayesian phylogenetics software as well. 
+
+* Parameter files are typically tabulator separated files, with one column per model parameter, and one line for each iteration or generation of the run. files produced by *Phylobayes* and *MrBayes* `.trace` or `.p`, respectively.   
+* Tree files contain one tree per iteration of the run. The most typical tree formats are Newick (e.g., used by Phylobayes, files end in `*.treelist`) and Nexus (used by MrBayes, `*.t` file ending).
+
+Examples of all file types can be found in [the example folder](https://github.com/gerthmicha/postpb/tree/master/example) of this repository.
+
+# Parameters
+
+When you start the app, the 'Parameters' will open automatically. You will notice that there is a side panel to the left, and a main display area to the right. The main display carries 4 tabs ('Traces', 'Violin', 'Density', 'Summary statistics'). The side panel is where you find all of the global options and settings, i.e., the settings that apply to each of the plots. 
+
+
+To start using it, upload 2 or more of your parameter files (described above). This tutorial will use the example data.
 
 
 
